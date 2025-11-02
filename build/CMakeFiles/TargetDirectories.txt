@@ -1,0 +1,7 @@
+/home/lihengda/02-EXPR-COMPILER/build/CMakeFiles/intrinsics_gen.dir
+/home/lihengda/02-EXPR-COMPILER/build/CMakeFiles/omp_gen.dir
+/home/lihengda/02-EXPR-COMPILER/build/CMakeFiles/acc_gen.dir
+/home/lihengda/02-EXPR-COMPILER/build/CMakeFiles/RISCVTargetParserTableGen.dir
+/home/lihengda/02-EXPR-COMPILER/build/CMakeFiles/expr.dir
+/home/lihengda/02-EXPR-COMPILER/build/CMakeFiles/edit_cache.dir
+/home/lihengda/02-EXPR-COMPILER/build/CMakeFiles/rebuild_cache.dir

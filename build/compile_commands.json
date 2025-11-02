@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/home/lihengda/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/c++ -I/usr/lib/llvm-18/include -g -std=gnu++17   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/expr.dir/main.cc.o -c /home/lihengda/02-EXPR-COMPILER/main.cc",
+  "file": "/home/lihengda/02-EXPR-COMPILER/main.cc",
+  "output": "CMakeFiles/expr.dir/main.cc.o"
+},
+{
+  "directory": "/home/lihengda/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/c++ -I/usr/lib/llvm-18/include -g -std=gnu++17   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/expr.dir/lexer.cc.o -c /home/lihengda/02-EXPR-COMPILER/lexer.cc",
+  "file": "/home/lihengda/02-EXPR-COMPILER/lexer.cc",
+  "output": "CMakeFiles/expr.dir/lexer.cc.o"
+},
+{
+  "directory": "/home/lihengda/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/c++ -I/usr/lib/llvm-18/include -g -std=gnu++17   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/expr.dir/parser.cc.o -c /home/lihengda/02-EXPR-COMPILER/parser.cc",
+  "file": "/home/lihengda/02-EXPR-COMPILER/parser.cc",
+  "output": "CMakeFiles/expr.dir/parser.cc.o"
+},
+{
+  "directory": "/home/lihengda/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/c++ -I/usr/lib/llvm-18/include -g -std=gnu++17   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/expr.dir/printVistor.cc.o -c /home/lihengda/02-EXPR-COMPILER/printVistor.cc",
+  "file": "/home/lihengda/02-EXPR-COMPILER/printVistor.cc",
+  "output": "CMakeFiles/expr.dir/printVistor.cc.o"
+},
+{
+  "directory": "/home/lihengda/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/c++ -I/usr/lib/llvm-18/include -g -std=gnu++17   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/expr.dir/codegen.cc.o -c /home/lihengda/02-EXPR-COMPILER/codegen.cc",
+  "file": "/home/lihengda/02-EXPR-COMPILER/codegen.cc",
+  "output": "CMakeFiles/expr.dir/codegen.cc.o"
+},
+{
+  "directory": "/home/lihengda/02-EXPR-COMPILER/build",
+  "command": "/usr/bin/c++ -I/usr/lib/llvm-18/include -g -std=gnu++17   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/expr.dir/type.cc.o -c /home/lihengda/02-EXPR-COMPILER/type.cc",
+  "file": "/home/lihengda/02-EXPR-COMPILER/type.cc",
+  "output": "CMakeFiles/expr.dir/type.cc.o"
+}
+]

@@ -1,0 +1,10 @@
+# ninja log v5
+1	852	1762003199991373813	CMakeFiles/expr.dir/main.cc.o	cbad02f4494ce377
+415	611	1762004510886049351	/home/lihengda/02-EXPR-COMPILER/bin/expr	1ecc7d0b89436a03
+703	1778	1762003062504597041	CMakeFiles/expr.dir/codegen.cc.o	5fc68cc428e07c1b
+1	259	1762002590672307413	CMakeFiles/expr.dir/lexer.cc.o	e6c5ad6dbe0427b7
+1	415	1762004510694049335	CMakeFiles/expr.dir/parser.cc.o	7bfe7edb92ef23dc
+1	275	1762003778179859708	CMakeFiles/expr.dir/printVistor.cc.o	bc3835de5fe09d52
+829	839	1762002730927894317	CMakeFiles/expr.dir/type.cc.o	d5f575be20db60f2
+1	383	1762004567951993490	CMakeFiles/expr.dir/parser.cc.o	7bfe7edb92ef23dc
+383	562	1762004568127993500	/home/lihengda/02-EXPR-COMPILER/bin/expr	1ecc7d0b89436a03
